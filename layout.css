@@ -1,0 +1,94 @@
+html {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+     background: linear-gradient(135deg, #1f3f5f, #3f78a8);
+    color: white;
+    font-family: Arial;
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    background-image: url("background.jpg");
+    background-position: center;
+	padding:5mm;
+    color: white;
+}
+
+h1 { 
+    font-size: 36pt;
+    letter-spacing: 1px
+}
+
+main {
+    padding: 5mm;
+    padding-bottom: 1cm;
+}
+
+hr {
+    background-color:#1f4e79;
+    height: 2px;
+    border: 0;
+    margin-top: -6px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    padding-left: 1em; 
+    overflow: hidden;
+    background-color: #0f2f4f;
+}
+
+nav li {
+    float: left;
+}
+
+nav li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+nav li a:hover {
+    background-color: #1e4f7a;
+}
+
+footer {
+    background-color: #0f2f4f;
+    color: white;
+    font-size: 9pt;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+footer p {
+    margin: 0.7em;
+}
+
+.profile-picture {
+	width: 300px;
+    border: solid 0.3em darkgray;
+    border-top-left-radius: 5em;
+    border-top-right-radius: 5em;
+    border-bottom-left-radius: 5em;
+    border-bottom-right-radius: 5em;
+}
+
+table {
+    text-align: center;
+    border: solid 1px black;
+    border-spacing: 1px;
+}
+th, td {
+    border: solid 1px black;
+    padding: 4px;
+}
